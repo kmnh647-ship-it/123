@@ -1,0 +1,6 @@
+{
+  "name": "Visiona Pro AR Glasses",
+  "description": "High-end product landing page for AR glasses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
